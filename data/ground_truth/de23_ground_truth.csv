@@ -1,0 +1,875 @@
+state_code,structure_number,deck_cond,superstructure_cond,substructure_cond,culvert_cond,scour_critical,min_condition_rating,is_structurally_deficient,is_scour_critical,condition_category
+103,1001 279,8,5,2,2,,2,True,False,Poor
+103,1001A279,7,6,2,5,,2,True,False,Poor
+103,1001B009,8,7,5,5,,5,False,False,Fair
+103,1002 232,1,5,2,5,,1,True,False,Poor
+103,1003 225,1,6,6,5,,1,True,False,Poor
+103,1008 221,2,6,5,5,,2,True,False,Poor
+103,1009 221,9,6,2,5,,2,True,False,Poor
+103,1011N267,2,6,7,5,,2,True,False,Poor
+103,1011S267,2,6,7,5,,2,True,False,Poor
+103,1014 221,4,7,5,5,,4,True,False,Poor
+103,1016 221,3,6,4,5,,3,True,False,Poor
+103,1017 221,9,7,5,5,,5,False,False,Fair
+103,1018 221,0,6,4,5,,0,True,False,Poor
+103,1020 232,5,6,2,5,,2,True,False,Poor
+103,1023A231,6,4,2,5,,2,True,False,Poor
+103,1024 004,2,7,N,5,,2,True,False,Poor
+103,1026 203,2,6,6,5,,2,True,False,Poor
+103,1032 203,7,6,4,5,,4,True,False,Poor
+103,1033 203,3,6,3,5,,3,True,False,Poor
+103,1035 203,1,6,3,5,,1,True,False,Poor
+103,1038 209,1,7,5,5,,1,True,False,Poor
+103,1041 206,7,6,N,5,,5,False,False,Fair
+103,1043 215,3,6,4,5,,3,True,False,Poor
+103,1043B043,8,6,9,5,,5,False,False,Fair
+103,1044 214,2,6,5,5,,2,True,False,Poor
+103,1045 000,2,7,9,5,,2,True,False,Poor
+103,1048 210,9,6,5,5,,5,False,False,Fair
+103,1051A209,9,5,7,5,,5,False,False,Fair
+103,1052A017,1,6,9,5,,1,True,False,Poor
+103,1054 207,9,6,6,5,,5,False,False,Fair
+103,1054A017,0,6,9,5,,0,True,False,Poor
+103,1055 207,7,6,6,5,,5,False,False,Fair
+103,1056 207,5,5,6,5,,5,False,False,Fair
+103,1057A024,4,5,9,5,,4,True,False,Poor
+103,1058 217,5,5,5,5,,5,False,False,Fair
+103,1059 000,8,7,N,5,,5,False,False,Fair
+103,1061 000,8,5,9,5,,5,False,False,Fair
+103,1062 000,7,6,N,5,,5,False,False,Fair
+103,1063 000,7,5,N,5,,5,False,False,Fair
+103,1065 000,9,6,9,5,,5,False,False,Fair
+103,1067 000,9,7,6,5,,5,False,False,Fair
+103,1068 235,8,7,2,5,,2,True,False,Poor
+103,1069 232,1,6,2,5,,1,True,False,Poor
+103,1071 232,7,5,N,5,,5,False,False,Fair
+103,1073C017,1,6,8,5,,1,True,False,Poor
+103,1073D017,1,6,8,5,,1,True,False,Poor
+103,1074C207,0,6,6,5,,0,True,False,Poor
+103,1077 004,0,7,9,5,,0,True,False,Poor
+103,1079 004,1,7,3,5,,1,True,False,Poor
+103,1088 244,9,6,4,5,,4,True,False,Poor
+103,1097 243,7,7,N,5,,5,False,False,Fair
+103,1099 243,5,6,4,5,,4,True,False,Poor
+103,1103 000,0,4,2,5,,0,True,False,Poor
+103,1105 241,0,6,N,5,,0,True,False,Poor
+103,1111 253,3,6,5,5,,3,True,False,Poor
+103,1112 257,8,7,2,5,,2,True,False,Poor
+103,1118 258,0,7,2,5,,0,True,False,Poor
+103,1119 261,7,5,5,5,,5,False,False,Fair
+103,1120 261,7,6,3,5,,3,True,False,Poor
+103,1127 251,2,7,4,5,,2,True,False,Poor
+103,1128 258,7,6,4,5,,4,True,False,Poor
+103,1130 261,6,7,5,5,,5,False,False,Fair
+103,1135 259,9,6,4,5,,4,True,False,Poor
+103,1137 263A,7,6,2,5,,2,True,False,Poor
+103,1138 237,6,7,9,5,,5,False,False,Fair
+103,1143 271,7,7,9,5,,5,False,False,Fair
+103,1145 270,4,6,N,5,,4,True,False,Poor
+103,1147 270,3,6,9,5,,3,True,False,Poor
+103,1148A330,7,7,4,5,,4,True,False,Poor
+103,1149 021,8,6,9,5,,5,False,False,Fair
+103,1150 011B,9,6,6,5,,5,False,False,Fair
+103,1151 011C,8,6,6,5,,5,False,False,Fair
+103,1152 011,0,6,9,5,,0,True,False,Poor
+103,1153 011,7,5,7,3,,3,True,False,Poor
+103,1154 000,7,7,9,5,,5,False,False,Fair
+103,1155 012,0,5,2,5,,0,True,False,Poor
+103,1156 331,3,6,6,5,,3,True,False,Poor
+103,1157E336,0,6,2,5,,0,True,False,Poor
+103,1157W336,8,6,5,5,,5,False,False,Fair
+103,1159 327,9,3,4,5,,3,True,False,Poor
+103,1160 336,3,6,2,5,,2,True,False,Poor
+103,1161 027A,4,6,4,5,,4,True,False,Poor
+103,1162 021,6,5,5,5,,5,False,False,Fair
+103,1163 021,8,5,9,5,,5,False,False,Fair
+103,1166 282,5,6,9,5,,5,False,False,Fair
+103,1167 090A,5,5,N,5,,5,False,False,Fair
+103,1172A275,8,6,5,5,,5,False,False,Fair
+103,1177 274,4,7,2,5,,2,True,False,Poor
+103,1179 282,2,6,7,5,,2,True,False,Poor
+103,1180 000,0,7,N,5,,0,True,False,Poor
+103,1182 270,3,5,2,5,,2,True,False,Poor
+103,1184 282,2,6,6,5,,2,True,False,Poor
+103,1187 283,5,6,N,5,,5,False,False,Fair
+103,1188 000,7,6,N,5,,5,False,False,Fair
+103,1189 000,3,5,9,5,,3,True,False,Poor
+103,1190 031,9,6,4,5,,4,True,False,Poor
+103,1191 318,3,6,5,5,,3,True,False,Poor
+103,1192 318C,9,5,2,5,,2,True,False,Poor
+103,1193 332,2,6,4,5,,2,True,False,Poor
+103,1196 316,5,5,6,5,,5,False,False,Fair
+103,1200 321,2,7,N,5,,2,True,False,Poor
+103,1201 000,7,7,9,5,,5,False,False,Fair
+103,1202 298,3,6,6,5,,3,True,False,Poor
+103,1203 013,0,6,5,5,,0,True,False,Poor
+103,1211A011,5,6,9,5,,5,False,False,Fair
+103,1212 322,0,5,8,5,,0,True,False,Poor
+103,1213 000,4,6,6,5,,4,True,False,Poor
+103,1216 329,8,5,2,0,,0,True,False,Poor
+103,1218 302,8,6,5,5,,5,False,False,Fair
+103,1220 336A,7,8,9,5,,5,False,False,Fair
+103,1222 336A,5,7,6,5,,5,False,False,Fair
+103,1223 6278,6,7,6,5,,5,False,False,Fair
+103,1224 325,1,7,3,5,,1,True,False,Poor
+103,1229 303,4,6,3,5,,3,True,False,Poor
+103,1229A011,4,5,2,5,,2,True,False,Poor
+103,1229B011,5,5,2,5,,2,True,False,Poor
+103,1230 352,6,6,9,5,,5,False,False,Fair
+103,1231 013,5,6,2,5,,2,True,False,Poor
+103,1233 012,8,6,5,5,,5,False,False,Fair
+103,1234 011,4,5,9,5,,4,True,False,Poor
+103,1235 020,4,7,5,5,,4,True,False,Poor
+103,1236 352,9,6,5,5,,5,False,False,Fair
+103,1241E336,1,7,N,5,,1,True,False,Poor
+103,1241W336,1,6,N,5,,1,True,False,Poor
+103,1242 352,7,8,N,5,,5,False,False,Fair
+103,1245 355,7,5,9,5,,5,False,False,Fair
+103,1246 347,7,5,N,5,,5,False,False,Fair
+103,1247 000,6,6,N,5,,5,False,False,Fair
+103,1251 355,0,6,6,5,,0,True,False,Poor
+103,1253 026,9,6,9,5,,5,False,False,Fair
+103,1254 350,9,7,4,5,,4,True,False,Poor
+103,1255 018C,3,7,5,5,,3,True,False,Poor
+103,1256 339,6,6,9,5,,5,False,False,Fair
+103,1257 018A,8,6,4,5,,4,True,False,Poor
+103,1260 346,9,6,5,5,,5,False,False,Fair
+103,1261 048,5,6,5,5,,5,False,False,Fair
+103,1262N336,4,5,7,5,,4,True,False,Poor
+103,1262S336,2,6,7,5,,2,True,False,Poor
+103,1264N336,4,6,7,5,,4,True,False,Poor
+103,1264S336,4,6,7,5,,4,True,False,Poor
+103,1266 026,7,5,N,5,,5,False,False,Fair
+103,1266A347,6,7,5,5,,5,False,False,Fair
+103,1266B347,9,7,5,5,,5,False,False,Fair
+103,1267 026,0,7,9,5,,0,True,False,Poor
+103,1267N067,8,7,4,5,,4,True,False,Poor
+103,1267S067,1,7,5,5,,1,True,False,Poor
+103,1268A6052,6,7,9,5,,5,False,False,Fair
+103,1268B6052,0,7,9,5,,0,True,False,Poor
+103,1274 312,4,7,N,5,,4,True,False,Poor
+103,1275 312,2,6,7,5,,2,True,False,Poor
+103,1276 041,6,7,9,5,,5,False,False,Fair
+103,1277 363,6,6,6,5,,5,False,False,Fair
+103,1279E003,7,6,7,5,,5,False,False,Fair
+103,1279W003,6,6,7,5,,5,False,False,Fair
+103,1280 360,9,6,9,5,,5,False,False,Fair
+103,1281 366,4,6,5,5,,4,True,False,Poor
+103,1282 366,5,6,5,5,,5,False,False,Fair
+103,1286A6505,1,7,9,5,,1,True,False,Poor
+103,1286E018,1,6,9,5,,1,True,False,Poor
+103,1286W018,3,6,8,5,,3,True,False,Poor
+103,1287E018,0,6,9,5,,0,True,False,Poor
+103,1287W018,4,6,9,5,,4,True,False,Poor
+103,1289 019,8,6,6,5,,5,False,False,Fair
+103,1290 378,2,6,9,5,,2,True,False,Poor
+103,1291 000,7,8,N,5,,5,False,False,Fair
+103,1292 340,9,6,9,5,,5,False,False,Fair
+103,1298 005,6,6,3,5,,3,True,False,Poor
+103,1299 035,1,7,7,5,,1,True,False,Poor
+103,1301 356,4,6,9,5,,4,True,False,Poor
+103,1303 378,2,7,4,5,,2,True,False,Poor
+103,1305 378,8,5,6,5,,5,False,False,Fair
+103,1305N082,2,7,9,5,,2,True,False,Poor
+103,1305S082,2,7,9,5,,2,True,False,Poor
+103,1306 409,9,7,7,5,,5,False,False,Fair
+103,1307 378,3,6,5,5,,3,True,False,Poor
+103,1308 378,0,6,6,5,,0,True,False,Poor
+103,1310 067,4,6,9,5,,4,True,False,Poor
+103,1313 067,2,6,7,5,,2,True,False,Poor
+103,1315N067,9,6,6,5,,5,False,False,Fair
+103,1315S067,6,6,6,5,,5,False,False,Fair
+103,1317N067,5,6,7,5,,5,False,False,Fair
+103,1317S067,0,7,8,5,,0,True,False,Poor
+103,1318 406,4,7,9,5,,4,True,False,Poor
+103,1319 407,1,6,4,5,,1,True,False,Poor
+103,1319N067,1,6,4,5,,1,True,False,Poor
+103,1319S067,1,6,9,5,,1,True,False,Poor
+103,1320 397,9,6,9,5,,5,False,False,Fair
+103,1321B000,5,6,N,5,,5,False,False,Fair
+103,1322 011,9,6,9,5,,5,False,False,Fair
+103,1323 011,6,6,9,5,,5,False,False,Fair
+103,1324 397,7,6,N,5,,5,False,False,Fair
+103,1325 397,4,7,9,5,,4,True,False,Poor
+103,1326 364,1,6,2,5,,1,True,False,Poor
+103,1327 364,6,7,4,5,,4,True,False,Poor
+103,1328N067,0,7,8,5,,0,True,False,Poor
+103,1328S067,4,6,8,5,,4,True,False,Poor
+103,1329N067,8,7,6,5,,5,False,False,Fair
+103,1329S067,8,7,7,5,,5,False,False,Fair
+103,1331A6332,3,7,8,5,,3,True,False,Poor
+103,1331B6338,1,7,8,5,,1,True,False,Poor
+103,1331N067,6,6,6,5,,5,False,False,Fair
+103,1331S067,9,6,9,5,,5,False,False,Fair
+103,1336 026,1,6,2,5,,1,True,False,Poor
+103,1341 6014,5,5,8,5,,5,False,False,Fair
+103,1345 367,8,6,2,5,,2,True,False,Poor
+103,1351 387A,7,7,2,5,,2,True,False,Poor
+103,1353D 000,9,8,N,5,,5,False,False,Fair
+103,1354N387,8,7,9,5,,5,False,False,Fair
+103,1354S387,1,6,9,5,,1,True,False,Poor
+103,1355 356,3,6,5,5,,3,True,False,Poor
+103,1356 048,7,6,5,5,,5,False,False,Fair
+103,1357 048,7,5,9,5,,5,False,False,Fair
+103,1361 356,3,6,6,5,,3,True,False,Poor
+103,1366 399,4,7,6,5,,4,True,False,Poor
+103,1367 000,7,7,9,5,,5,False,False,Fair
+103,1377 435,5,7,5,5,,5,False,False,Fair
+103,1386 002,2,6,6,5,,2,True,False,Poor
+103,1390 424,7,5,5,5,,5,False,False,Fair
+103,1391 424,3,4,5,5,,3,True,False,Poor
+103,1392 424,3,5,5,5,,3,True,False,Poor
+103,1393 441,0,6,3,5,,0,True,False,Poor
+103,1393N001,2,5,8,5,,2,True,False,Poor
+103,1393S001,2,5,8,5,,2,True,False,Poor
+103,1394N022,6,5,6,5,,5,False,False,Fair
+103,1394S022,1,5,4,5,,1,True,False,Poor
+103,1405 429,8,6,4,5,,4,True,False,Poor
+103,1406 430,7,7,N,5,,5,False,False,Fair
+103,1407 442,7,6,2,5,,2,True,False,Poor
+103,1410 000,7,6,N,5,,5,False,False,Fair
+103,1413 432,7,5,N,5,,5,False,False,Fair
+103,1420 461,7,9,N,5,,5,False,False,Fair
+103,1420A420,5,7,9,5,,5,False,False,Fair
+103,1423A423,2,5,9,5,,2,True,False,Poor
+103,1424 446,2,6,5,5,,2,True,False,Poor
+103,1427 459,7,6,4,5,,4,True,False,Poor
+103,1432 084,9,7,9,5,,5,False,False,Fair
+103,1433 084,7,7,8,5,,5,False,False,Fair
+103,1434 040,0,7,6,5,,0,True,False,Poor
+103,1436 084,8,7,N,5,,5,False,False,Fair
+103,1436A413,3,6,6,5,,3,True,False,Poor
+103,1438 463,0,7,7,5,,0,True,False,Poor
+103,1438A438,6,5,9,5,,5,False,False,Fair
+103,1440 014,2,6,5,5,,2,True,False,Poor
+103,1443 038,2,5,4,5,,2,True,False,Poor
+103,1444 084,0,7,N,5,,0,True,False,Poor
+103,1445 449,4,7,5,5,,4,True,False,Poor
+103,1447 449,3,5,5,5,,3,True,False,Poor
+103,1448 456,8,5,6,5,,5,False,False,Fair
+103,1451 455,2,5,5,5,,2,True,False,Poor
+103,1452 449,5,6,5,5,,5,False,False,Fair
+103,1454 465,7,7,N,5,,5,False,False,Fair
+103,1455 466,7,8,N,5,,5,False,False,Fair
+103,1456 045,8,7,6,5,,5,False,False,Fair
+103,1457 030,4,6,6,5,,4,True,False,Poor
+103,1458 413,0,7,6,5,,0,True,False,Poor
+103,1460A413,0,7,7,5,,0,True,False,Poor
+103,1460N084,6,7,8,5,,5,False,False,Fair
+103,1460S084,0,7,7,5,,0,True,False,Poor
+103,1461 468,3,7,7,5,,3,True,False,Poor
+103,1464 030,8,6,7,5,,5,False,False,Fair
+103,1465 000,8,7,N,5,,5,False,False,Fair
+103,1466N084,2,8,8,5,,2,True,False,Poor
+103,1466S084,2,8,8,5,,2,True,False,Poor
+103,1467N084,8,8,8,5,,5,False,False,Fair
+103,1467S084,8,8,8,5,,5,False,False,Fair
+103,1468N084,6,8,8,5,,5,False,False,Fair
+103,1468S084,6,8,8,5,,5,False,False,Fair
+103,1470N084,6,7,6,5,,5,False,False,Fair
+103,1470S084,7,7,8,5,,5,False,False,Fair
+103,1471 047,4,7,5,5,,4,True,False,Poor
+103,1472N084,0,7,6,5,,0,True,False,Poor
+103,1472S084,0,8,9,5,,0,True,False,Poor
+103,1473 040,6,7,6,5,,5,False,False,Fair
+103,1474 040,9,6,7,3,,3,True,False,Poor
+103,1475 437,7,8,4,5,,4,True,False,Poor
+103,1476 483,7,6,3,5,,3,True,False,Poor
+103,1477N084,9,7,7,5,,5,False,False,Fair
+103,1477S084,5,7,6,5,,5,False,False,Fair
+103,1479 6617,5,8,9,5,,5,False,False,Fair
+103,1480N084,4,8,8,5,,4,True,False,Poor
+103,1480S084,4,7,8,5,,4,True,False,Poor
+103,1482 010,2,8,9,5,,2,True,False,Poor
+103,1486 445,4,7,7,5,,4,True,False,Poor
+103,1488N001,6,6,6,5,,5,False,False,Fair
+103,1488S001,8,4,4,5,,4,True,False,Poor
+103,1498 000,4,5,N,5,,4,True,False,Poor
+103,1499 000,1,6,5,5,,1,True,False,Poor
+103,1501 006,2,6,9,5,,2,True,False,Poor
+103,1501A6262,3,6,9,5,,3,True,False,Poor
+103,1501B6263,9,6,9,5,,5,False,False,Fair
+103,1503 447,2,7,5,5,,2,True,False,Poor
+103,1504 442,3,7,2,5,,2,True,False,Poor
+103,1505 000,4,6,2,5,,2,True,False,Poor
+103,1506 399,5,6,4,5,,4,True,False,Poor
+103,1507N084,6,7,7,5,,5,False,False,Fair
+103,1507S084,6,8,8,5,,5,False,False,Fair
+103,1508B6611,8,8,N,5,,5,False,False,Fair
+103,1509 000,3,6,6,5,,3,True,False,Poor
+103,1527 334,9,5,5,5,,5,False,False,Fair
+103,1531 006,3,6,9,5,,3,True,False,Poor
+103,1536 231,1,7,N,5,,1,True,False,Poor
+103,1542 213,6,6,N,5,,5,False,False,Fair
+103,1543 213,5,7,5,5,,5,False,False,Fair
+103,1545 203,3,6,N,5,,3,True,False,Poor
+103,1550 024,7,5,2,5,,2,True,False,Poor
+103,1552 024,7,5,N,5,,5,False,False,Fair
+103,1555 356,0,5,9,5,,0,True,False,Poor
+103,1558 050,8,5,6,5,,5,False,False,Fair
+103,1559 050,3,7,9,5,,3,True,False,Poor
+103,1567 220,3,6,5,5,,3,True,False,Poor
+103,1567A501,3,7,6,5,,3,True,False,Poor
+103,1570 004,4,6,7,5,,4,True,False,Poor
+103,1572 211,7,5,N,5,,5,False,False,Fair
+103,1575 024,1,6,2,5,,1,True,False,Poor
+103,1576 043,7,6,2,5,,2,True,False,Poor
+103,1577 050,8,6,2,5,,2,True,False,Poor
+103,1578 050,3,6,9,5,,3,True,False,Poor
+103,1579 502,7,6,5,5,,5,False,False,Fair
+103,1585 049,1,6,5,5,,1,True,False,Poor
+103,1587 267,1,5,4,5,,1,True,False,Poor
+103,1589 009,4,6,5,5,,4,True,False,Poor
+103,1600 006,2,6,2,5,,2,True,False,Poor
+103,1601 6003,1,5,9,5,,1,True,False,Poor
+103,1603 294,2,7,9,5,,2,True,False,Poor
+103,1604 006,1,5,9,5,,1,True,False,Poor
+103,1606 006,3,6,9,5,,3,True,False,Poor
+103,1608 009,7,5,3,5,,3,True,False,Poor
+103,1609 237,7,7,2,5,,2,True,False,Poor
+103,1609A000,4,5,9,5,,4,True,False,Poor
+103,1609B000,3,6,6,5,,3,True,False,Poor
+103,1609D000,2,6,6,5,,2,True,False,Poor
+103,1622 314,7,7,9,5,,5,False,False,Fair
+103,1623 000,8,7,N,5,,5,False,False,Fair
+103,1629 027,9,6,4,5,,4,True,False,Poor
+103,1631 011,6,6,9,5,,5,False,False,Fair
+103,1632 011,3,6,4,5,,3,True,False,Poor
+103,1633 011,0,5,4,5,,0,True,False,Poor
+103,1634 027,0,7,2,5,,0,True,False,Poor
+103,1635E011,3,6,7,5,,3,True,False,Poor
+103,1635W011,5,6,7,5,,5,False,False,Fair
+103,1640 011,6,5,9,5,,5,False,False,Fair
+103,1641 387,6,6,4,5,,4,True,False,Poor
+103,1645 351,7,6,9,5,,5,False,False,Fair
+103,1648E018,8,7,5,5,,5,False,False,Fair
+103,1648W018,8,7,9,5,,5,False,False,Fair
+103,1649 387,9,6,4,5,,4,True,False,Poor
+103,1649A387,5,5,6,5,,5,False,False,Fair
+103,1651 332,1,7,5,5,,1,True,False,Poor
+103,1655 031,8,5,7,5,,5,False,False,Fair
+103,1658 000,7,7,N,5,,5,False,False,Fair
+103,1659 000,7,6,N,5,,5,False,False,Fair
+103,1660 082,5,5,9,5,,5,False,False,Fair
+103,1661 034G,4,5,4,5,,4,True,False,Poor
+103,1662 032,7,7,9,5,,5,False,False,Fair
+103,1666 033,0,7,9,5,,0,True,False,Poor
+103,1667S033,0,6,9,5,,0,True,False,Poor
+103,1672 026,0,5,9,5,,0,True,False,Poor
+103,1675 006,3,7,9,5,,3,True,False,Poor
+103,1676 006,2,7,9,5,,2,True,False,Poor
+103,1677 006,5,7,7,5,,5,False,False,Fair
+103,1678 006,6,7,9,5,,5,False,False,Fair
+103,1680 006,9,6,5,5,,5,False,False,Fair
+103,1683 029,4,7,5,5,,4,True,False,Poor
+103,1684 028,8,5,2,3,,2,True,False,Poor
+103,1685 000,8,5,7,5,,5,False,False,Fair
+103,1686 029,1,5,2,2,,1,True,False,Poor
+103,1687 029,5,4,3,2,,2,True,False,Poor
+103,1688 029,7,5,2,2,,2,True,False,Poor
+103,1691 029B,6,7,9,5,,5,False,False,Fair
+103,1691A029B,9,8,9,5,,5,False,False,Fair
+103,1693 050,2,4,4,3,,2,True,False,Poor
+103,1696 360,6,6,6,5,,5,False,False,Fair
+103,1698 000,2,6,6,5,,2,True,False,Poor
+103,1698A000,1,5,4,5,,1,True,False,Poor
+103,1698B000,7,5,2,5,,2,True,False,Poor
+103,1701 397,7,5,4,5,,4,True,False,Poor
+103,1702 367,4,5,4,5,,4,True,False,Poor
+103,1703 387,4,6,7,5,,4,True,False,Poor
+103,1703A387,5,6,4,5,,4,True,False,Poor
+103,1704 056,8,6,7,5,,5,False,False,Fair
+103,1705 056,1,6,9,5,,1,True,False,Poor
+103,1706 056,4,6,9,5,,4,True,False,Poor
+103,1708 056,0,6,7,5,,0,True,False,Poor
+103,1709 056,0,6,7,5,,0,True,False,Poor
+103,1711 348,4,6,4,5,,4,True,False,Poor
+103,1714 347,0,8,5,5,,0,True,False,Poor
+103,1714A347,7,8,5,5,,5,False,False,Fair
+103,1715 018,8,5,9,5,,5,False,False,Fair
+103,1715A6048,6,5,9,5,,5,False,False,Fair
+103,1715B6047,7,5,9,5,,5,False,False,Fair
+103,1715C6047,0,6,9,5,,0,True,False,Poor
+103,1715D6048,9,6,9,5,,5,False,False,Fair
+103,1716 056,3,6,6,5,,3,True,False,Poor
+103,1716A6059,7,6,9,5,,5,False,False,Fair
+103,1716B6058,7,7,9,5,,5,False,False,Fair
+103,1716C6058,9,7,9,5,,5,False,False,Fair
+103,1716D6058,2,7,4,5,,2,True,False,Poor
+103,1717 056,7,6,9,5,,5,False,False,Fair
+103,1717A6053,1,8,3,5,,1,True,False,Poor
+103,1718 339,7,6,9,5,,5,False,False,Fair
+103,1719 056,8,5,9,5,,5,False,False,Fair
+103,1720 056,8,6,9,5,,5,False,False,Fair
+103,1727 056,0,6,9,5,,0,True,False,Poor
+103,1728 6116,0,6,9,5,,0,True,False,Poor
+103,1729 056,8,7,4,5,,4,True,False,Poor
+103,1733 019,2,5,9,5,,2,True,False,Poor
+103,1734 019,8,5,9,5,,5,False,False,Fair
+103,1735I6121,2,6,N,5,,2,True,False,Poor
+103,1736 056,9,5,7,5,,5,False,False,Fair
+103,1737 056,4,8,4,5,,4,True,False,Poor
+103,1737A056,8,4,3,5,0,3,True,True,Poor
+103,1737B056,7,5,4,5,0,4,True,True,Poor
+103,1738 059,4,6,9,5,,4,True,False,Poor
+103,1739 059,0,6,9,5,,0,True,False,Poor
+103,1740 060,1,6,9,5,,1,True,False,Poor
+103,1744 059,3,6,9,5,,3,True,False,Poor
+103,1745 059,5,5,9,5,,5,False,False,Fair
+103,1746 059,7,6,9,5,,5,False,False,Fair
+103,1748 059,4,5,6,5,,4,True,False,Poor
+103,1748N059,5,5,6,5,,5,False,False,Fair
+103,1748S059,2,5,6,5,,2,True,False,Poor
+103,1749 6142,3,5,6,5,,3,True,False,Poor
+103,1750 6148,2,7,9,5,,2,True,False,Poor
+103,1751 000,5,7,4,5,,4,True,False,Poor
+103,1752 000,2,6,4,5,,2,True,False,Poor
+103,1753 000,8,6,4,5,,4,True,False,Poor
+103,1754 000,3,6,4,5,,3,True,False,Poor
+103,1755 000,8,5,4,5,,4,True,False,Poor
+103,1756 6167,6,6,4,5,,4,True,False,Poor
+103,1757 009,3,5,4,5,,3,True,False,Poor
+103,1758E6141,7,5,6,5,,5,False,False,Fair
+103,1758F6149,4,6,6,5,,4,True,False,Poor
+103,1758G6149,1,5,6,5,,1,True,False,Poor
+103,1758H057,5,5,9,5,,5,False,False,Fair
+103,1759 059,4,5,9,5,,4,True,False,Poor
+103,1760 504,0,6,6,5,,0,True,False,Poor
+103,1762 6175,4,7,9,5,,4,True,False,Poor
+103,1763 6175,0,7,9,5,,0,True,False,Poor
+103,1764 6175,6,7,9,5,,5,False,False,Fair
+103,1766 059,3,5,5,5,,3,True,False,Poor
+103,1767 059,3,5,5,5,,3,True,False,Poor
+103,1768 059,4,6,5,5,,4,True,False,Poor
+103,1769 059,3,7,5,5,,3,True,False,Poor
+103,1771 059,2,6,6,5,,2,True,False,Poor
+103,1772 059,0,6,6,5,,0,True,False,Poor
+103,1774 059,3,6,N,5,,3,True,False,Poor
+103,1775 059,8,6,6,5,,5,False,False,Fair
+103,1776 059,5,6,6,5,,5,False,False,Fair
+103,1781 059,9,6,6,5,,5,False,False,Fair
+103,1782 059,6,6,6,5,,5,False,False,Fair
+103,1785 209,9,6,4,5,,4,True,False,Poor
+103,1786 059,1,6,5,5,,1,True,False,Poor
+103,1787 059,9,6,5,5,,5,False,False,Fair
+103,1788 059,2,7,N,5,,2,True,False,Poor
+103,1790 059,5,6,5,5,,5,False,False,Fair
+103,1791 059,5,6,5,5,,5,False,False,Fair
+103,1792 060,7,7,5,5,,5,False,False,Fair
+103,1795 017,2,6,4,5,,2,True,False,Poor
+103,1796 017,9,6,2,5,,2,True,False,Poor
+103,1797 6202,3,6,5,5,,3,True,False,Poor
+103,1799 060,7,6,N,5,,5,False,False,Fair
+103,1800 060,0,5,9,5,,0,True,False,Poor
+103,1802 060,8,5,6,5,,5,False,False,Fair
+103,1803 060,8,5,6,5,,5,False,False,Fair
+103,1804 060,6,6,6,5,,5,False,False,Fair
+103,1805 060,3,6,6,5,,3,True,False,Poor
+103,1806 060,5,6,6,5,,5,False,False,Fair
+103,1807 060,3,6,6,5,,3,True,False,Poor
+103,1808 6217,2,5,9,5,,2,True,False,Poor
+103,1809 369,8,6,9,5,,5,False,False,Fair
+103,1810 060,3,6,5,5,,3,True,False,Poor
+103,1811 060,7,6,6,5,,5,False,False,Fair
+103,1812 060,0,6,9,5,,0,True,False,Poor
+103,1813 060,4,5,7,5,,4,True,False,Poor
+103,1814 009,6,6,4,5,,4,True,False,Poor
+103,1815 009,5,5,4,5,,4,True,False,Poor
+103,1816 6231,0,6,6,5,,0,True,False,Poor
+103,1817N060,5,7,5,5,,5,False,False,Fair
+103,1817S060,5,7,9,5,,5,False,False,Fair
+103,1818 6234,7,6,6,5,,5,False,False,Fair
+103,1819N060,8,5,5,5,,5,False,False,Fair
+103,1819S060,8,5,5,5,,5,False,False,Fair
+103,1820N060,1,6,6,5,,1,True,False,Poor
+103,1820S060,3,6,6,5,,3,True,False,Poor
+103,1821N060,5,6,6,5,,5,False,False,Fair
+103,1821S060,5,6,6,5,,5,False,False,Fair
+103,1822N060,7,5,5,5,,5,False,False,Fair
+103,1822S060,1,6,5,5,,1,True,False,Poor
+103,1826N060,7,6,5,5,,5,False,False,Fair
+103,1826S060,7,5,5,5,,5,False,False,Fair
+103,1828 060,9,5,N,5,,5,False,False,Fair
+103,1829 000,3,6,7,5,,3,True,False,Poor
+103,1830 024,9,6,6,5,,5,False,False,Fair
+103,1831 060,6,6,9,5,,5,False,False,Fair
+103,1864 215B,8,6,4,5,,4,True,False,Poor
+103,1893N082,7,7,7,5,,5,False,False,Fair
+103,1893S082,7,7,7,5,,5,False,False,Fair
+103,1900N082,1,7,9,5,,1,True,False,Poor
+103,1900S082,0,8,9,5,,0,True,False,Poor
+103,1901N082,4,7,9,5,,4,True,False,Poor
+103,1901S082,4,7,9,5,,4,True,False,Poor
+103,1903N082,4,7,9,5,,4,True,False,Poor
+103,1903S082,1,7,9,5,,1,True,False,Poor
+103,1904N083,3,6,8,5,,3,True,False,Poor
+103,1904S083,3,6,8,5,,3,True,False,Poor
+103,1905N083,7,7,8,5,,5,False,False,Fair
+103,1905S083,7,7,8,5,,5,False,False,Fair
+103,1906N083,4,6,8,5,,4,True,False,Poor
+103,1906S083,7,6,8,5,,5,False,False,Fair
+103,1907N080,2,6,8,5,,2,True,False,Poor
+103,1907S080,2,7,7,5,,2,True,False,Poor
+103,1908N080,1,6,8,5,,1,True,False,Poor
+103,1908S080,1,7,8,5,,1,True,False,Poor
+103,1909N080,8,7,8,5,,5,False,False,Fair
+103,1909S080,8,7,8,5,,5,False,False,Fair
+103,1910N080,7,7,8,5,,5,False,False,Fair
+103,1910S080,4,7,8,5,,4,True,False,Poor
+103,1911N080,3,6,9,5,,3,True,False,Poor
+103,1911S080,3,6,9,5,,3,True,False,Poor
+103,1912N083,0,7,8,5,,0,True,False,Poor
+103,1912S083,0,7,8,5,,0,True,False,Poor
+103,1914N080,9,5,9,5,,5,False,False,Fair
+103,1914S080,9,5,9,5,,5,False,False,Fair
+103,1932N083,9,6,9,5,,5,False,False,Fair
+103,1932S083,9,6,9,5,,5,False,False,Fair
+103,2001A001,8,7,9,5,,5,False,False,Fair
+103,2001C001,4,6,9,5,,4,True,False,Poor
+103,2002C002,7,5,4,5,,4,True,False,Poor
+103,2002D002,3,5,7,5,,3,True,False,Poor
+103,2003A024,4,6,N,5,,4,True,False,Poor
+103,2003B003,7,7,9,5,,5,False,False,Fair
+103,2003C003,6,6,2,5,,2,True,False,Poor
+103,2004A004,9,7,5,5,,5,False,False,Fair
+103,2005C005,1,6,5,5,,1,True,False,Poor
+103,2005D005,0,6,9,5,,0,True,False,Poor
+103,2007B008,1,6,9,5,,1,True,False,Poor
+103,2008A008,1,6,6,5,,1,True,False,Poor
+103,2008B008,7,6,6,5,,5,False,False,Fair
+103,2008C120,8,7,9,5,,5,False,False,Fair
+103,2008D008,7,6,N,5,,5,False,False,Fair
+103,2008E010A,6,6,8,5,,5,False,False,Fair
+103,2008F010,9,6,6,5,,5,False,False,Fair
+103,2008G010,1,7,7,5,,1,True,False,Poor
+103,2008H008,8,5,4,5,,4,True,False,Poor
+103,2008I008,8,5,4,5,,4,True,False,Poor
+103,2008J008,0,6,4,5,,0,True,False,Poor
+103,2008K008,8,7,8,5,,5,False,False,Fair
+103,2008L008,8,8,8,5,,5,False,False,Fair
+103,2009A009,7,6,6,5,,5,False,False,Fair
+103,2009D009,9,6,9,5,,5,False,False,Fair
+103,2010A009,3,5,5,3,,3,True,False,Poor
+103,2012B012,0,5,3,2,,0,True,False,Poor
+103,2012C012,2,8,8,5,,2,True,False,Poor
+103,2013 000,6,7,9,5,,5,False,False,Fair
+103,2014B014,7,6,9,5,,5,False,False,Fair
+103,2014C014,8,7,9,5,,5,False,False,Fair
+103,2016A016,2,6,5,5,,2,True,False,Poor
+103,2016B016,8,7,N,5,,5,False,False,Fair
+103,2017A016,6,6,4,5,,4,True,False,Poor
+103,2017B017,9,7,9,5,,5,False,False,Fair
+103,2019A019,2,7,6,5,,2,True,False,Poor
+103,2019B019,7,8,9,5,,5,False,False,Fair
+103,2021A021,7,5,2,5,,2,True,False,Poor
+103,2023A023,8,5,3,5,,3,True,False,Poor
+103,2024A024,9,6,5,5,,5,False,False,Fair
+103,2024B024,3,6,9,5,,3,True,False,Poor
+103,2027A027,7,5,9,5,,5,False,False,Fair
+103,2027B027,7,6,6,5,,5,False,False,Fair
+103,2027D027,4,6,N,5,,4,True,False,Poor
+103,2029A029,2,7,9,5,,2,True,False,Poor
+103,2031A031,9,7,5,5,,5,False,False,Fair
+103,2033B033,8,7,9,5,,5,False,False,Fair
+103,2035A035,4,5,6,5,,4,True,False,Poor
+103,2035B035,0,7,6,5,,0,True,False,Poor
+103,2035C035,7,7,N,5,,5,False,False,Fair
+103,2036A036,1,7,4,5,,1,True,False,Poor
+103,2042A042,5,4,5,1,,1,True,False,Poor
+103,2050A050,0,7,6,5,,0,True,False,Poor
+103,2053B053,9,7,5,5,,5,False,False,Fair
+103,2053D053,5,7,5,5,,5,False,False,Fair
+103,2059E059,7,6,5,5,,5,False,False,Fair
+103,2060B060,3,6,5,5,,3,True,False,Poor
+103,2063A063,9,5,9,5,,5,False,False,Fair
+103,2064A076,8,7,5,5,,5,False,False,Fair
+103,2065A065,5,7,5,5,,5,False,False,Fair
+103,2065C065,6,7,4,5,,4,True,False,Poor
+103,2066A066,7,8,N,5,,5,False,False,Fair
+103,2066B066,9,6,9,5,,5,False,False,Fair
+103,2067A067,8,6,5,5,,5,False,False,Fair
+103,2067C067,2,6,6,5,,2,True,False,Poor
+103,2069A099,0,5,6,5,,0,True,False,Poor
+103,2084A084,6,7,6,5,,5,False,False,Fair
+103,2084B084,7,7,5,5,,5,False,False,Fair
+103,2084C084,9,7,9,5,,5,False,False,Fair
+103,2086A086,6,7,5,5,,5,False,False,Fair
+103,2088A088,7,6,N,5,,5,False,False,Fair
+103,2088B088,5,7,9,5,,5,False,False,Fair
+103,2091A091,7,6,N,5,,5,False,False,Fair
+103,2094A094,5,6,7,5,,5,False,False,Fair
+103,2095A095,3,7,6,4,,3,True,False,Poor
+103,2100A100,8,7,5,5,,5,False,False,Fair
+103,2103A103,5,6,6,5,,5,False,False,Fair
+103,2104A104,2,7,3,5,,2,True,False,Poor
+103,2104B104,0,6,N,5,,0,True,False,Poor
+103,2104C104,3,6,4,5,,3,True,False,Poor
+103,2111A111,5,7,N,5,,5,False,False,Fair
+103,2114A114,7,5,N,5,,5,False,False,Fair
+103,2118A118,7,7,N,5,,5,False,False,Fair
+103,2124B124,5,6,6,5,,5,False,False,Fair
+103,2133A133,0,7,N,5,,0,True,False,Poor
+103,2137B137,4,6,5,5,,4,True,False,Poor
+103,2143A143,9,6,4,5,,4,True,False,Poor
+103,2156A156,9,7,4,5,,4,True,False,Poor
+103,2156C156,5,7,7,5,,5,False,False,Fair
+103,2156N151,7,7,3,5,,3,True,False,Poor
+103,2156S151,4,7,3,5,,3,True,False,Poor
+103,2157N151,8,6,3,5,,3,True,False,Poor
+103,2157S151,6,6,3,5,,3,True,False,Poor
+103,2158A158,5,7,N,5,,5,False,False,Fair
+103,2162A162,1,6,7,5,,1,True,False,Poor
+103,2163A163,6,7,N,5,,5,False,False,Fair
+103,2185A185,7,6,6,5,,5,False,False,Fair
+103,2186A186,4,7,7,5,,4,True,False,Poor
+103,2190B190,5,6,6,5,,5,False,False,Fair
+103,2191 000,7,7,N,5,,5,False,False,Fair
+103,2195A195,6,7,9,5,,5,False,False,Fair
+103,2203A203,7,6,5,5,,5,False,False,Fair
+103,2207A207,7,5,6,5,,5,False,False,Fair
+103,2208A208,7,6,6,5,,5,False,False,Fair
+103,2208B208,2,6,6,5,,2,True,False,Poor
+103,2208C208,0,7,6,5,,0,True,False,Poor
+103,2210A210,9,7,5,5,,5,False,False,Fair
+103,2211A211,5,6,2,5,,2,True,False,Poor
+103,2212A212,0,7,5,5,,0,True,False,Poor
+103,2213A213,9,7,7,5,,5,False,False,Fair
+103,2214A214,7,6,6,5,,5,False,False,Fair
+103,2220A220,7,5,N,5,,5,False,False,Fair
+103,2221A221,7,7,N,5,,5,False,False,Fair
+103,2222A222,1,7,6,5,,1,True,False,Poor
+103,2223A223,5,6,6,5,,5,False,False,Fair
+103,2225A225,1,7,7,5,,1,True,False,Poor
+103,2227B227,7,7,N,5,,5,False,False,Fair
+103,2249A249,1,6,6,5,,1,True,False,Poor
+103,2254A254,7,6,N,5,,5,False,False,Fair
+103,2266A266,7,6,N,5,,5,False,False,Fair
+103,2268A268,9,5,6,5,,5,False,False,Fair
+103,2284A284,9,6,7,5,,5,False,False,Fair
+103,2285A285,9,6,6,4,,4,True,False,Poor
+103,2286A286,7,7,N,5,,5,False,False,Fair
+103,2291A291,7,7,N,5,,5,False,False,Fair
+103,2294A294,9,7,5,5,,5,False,False,Fair
+103,2294B294,8,7,5,5,,5,False,False,Fair
+103,2299B299,7,6,2,5,,2,True,False,Poor
+103,2304C304,4,6,6,5,,4,True,False,Poor
+103,2305A305,9,6,6,5,,5,False,False,Fair
+103,2307A307,0,7,6,5,,0,True,False,Poor
+103,2308B308,7,5,N,5,,5,False,False,Fair
+103,2345 345,8,7,9,5,,5,False,False,Fair
+103,2356A356A,8,6,4,5,,4,True,False,Poor
+103,2356B356,8,4,3,5,,3,True,False,Poor
+103,2356C356,9,5,7,5,,5,False,False,Fair
+103,2357B357,5,6,9,5,,5,False,False,Fair
+103,2363A363,0,6,6,5,,0,True,False,Poor
+103,2364B364,8,7,4,5,,4,True,False,Poor
+103,2371A371,1,7,N,5,,1,True,False,Poor
+103,2371C371,7,7,N,5,,5,False,False,Fair
+103,2378B378,6,6,6,5,,5,False,False,Fair
+103,2380A380,1,6,5,5,,1,True,False,Poor
+103,2381A381,4,7,6,5,,4,True,False,Poor
+103,2384A384,7,6,7,5,,5,False,False,Fair
+103,2384C384,7,7,N,5,,5,False,False,Fair
+103,2388A388,0,6,7,5,,0,True,False,Poor
+103,2388B388,6,6,6,5,,5,False,False,Fair
+103,2389A389,3,6,6,5,,3,True,False,Poor
+103,2390C390,4,6,6,5,,4,True,False,Poor
+103,2398B398,6,6,6,5,,5,False,False,Fair
+103,2409A409,7,5,9,5,,5,False,False,Fair
+103,2409B409,7,8,7,5,,5,False,False,Fair
+103,2418A418,4,6,7,5,,4,True,False,Poor
+103,2429A429,3,7,N,5,,3,True,False,Poor
+103,2430A430,0,7,6,5,,0,True,False,Poor
+103,2443B443,7,7,N,5,,5,False,False,Fair
+103,2501 000,8,6,7,5,,5,False,False,Fair
+103,2502 020,3,7,4,5,,3,True,False,Poor
+103,2503 000,7,3,7,5,,3,True,False,Poor
+103,2504 000,4,3,8,0,,0,True,False,Poor
+103,2505 000,8,7,9,5,,5,False,False,Fair
+103,2915N150,7,7,9,5,,5,False,False,Fair
+103,2915S150,7,7,9,5,,5,False,False,Fair
+103,2916N150,7,7,9,5,,5,False,False,Fair
+103,2916S150,7,7,9,5,,5,False,False,Fair
+103,2917N150,3,6,9,5,,3,True,False,Poor
+103,2917S150,8,6,9,5,,5,False,False,Fair
+103,2918N150,7,6,9,5,,5,False,False,Fair
+103,2918S150,7,7,9,5,,5,False,False,Fair
+103,2919N150,0,6,9,5,,0,True,False,Poor
+103,2919S150,0,6,9,5,,0,True,False,Poor
+103,2920N150,7,6,9,5,,5,False,False,Fair
+103,2920S150,7,6,9,5,,5,False,False,Fair
+103,2921E7046,0,7,9,5,,0,True,False,Poor
+103,2921W7045,0,8,9,5,,0,True,False,Poor
+103,2922N150,9,6,9,5,,5,False,False,Fair
+103,2922S150,9,6,9,5,,5,False,False,Fair
+103,2923N150,2,5,9,5,,2,True,False,Poor
+103,2923S150,9,6,9,5,,5,False,False,Fair
+103,2924N150,3,7,9,5,,3,True,False,Poor
+103,2924S150,3,6,9,5,,3,True,False,Poor
+103,2925 150,5,6,9,5,,5,False,False,Fair
+103,2926 150A,3,7,9,5,,3,True,False,Poor
+103,2927N150,3,7,9,5,,3,True,False,Poor
+103,2927S150,3,7,9,5,,3,True,False,Poor
+103,2929E150A,5,7,9,5,,5,False,False,Fair
+103,2929W150A,2,6,9,5,,2,True,False,Poor
+103,2930E150A,8,7,8,5,,5,False,False,Fair
+103,2930W150A,8,7,8,5,,5,False,False,Fair
+103,2931 150A,3,5,2,5,,2,True,False,Poor
+103,3001 014,8,6,4,5,,4,True,False,Poor
+103,3002 036,9,5,7,5,,5,False,False,Fair
+103,3003N007,2,5,5,5,,2,True,False,Poor
+103,3003S007,9,5,9,5,,5,False,False,Fair
+103,3004 206,8,7,7,5,,5,False,False,Fair
+103,3102 612,7,5,N,5,,5,False,False,Fair
+103,3108 016,5,7,5,5,,5,False,False,Fair
+103,3112 404,5,5,6,5,,5,False,False,Fair
+103,3121 602,7,5,N,5,,5,False,False,Fair
+103,3122 567A,0,7,7,5,,0,True,False,Poor
+103,3128 545,4,5,5,5,,4,True,False,Poor
+103,3129 040,3,6,5,5,,3,True,False,Poor
+103,3130 040,5,6,5,5,,5,False,False,Fair
+103,3131 600,3,5,5,5,,3,True,False,Poor
+103,3132 565,5,7,N,5,,5,False,False,Fair
+103,3139 597,7,8,N,5,,5,False,False,Fair
+103,3140 597,4,7,9,5,,4,True,False,Poor
+103,3143 583A,7,6,N,5,,5,False,False,Fair
+103,3146A004,4,6,9,5,,4,True,False,Poor
+103,3150N014,9,7,7,5,,5,False,False,Fair
+103,3150S014,9,7,7,5,,5,False,False,Fair
+103,3151 013,6,3,2,5,,2,True,False,Poor
+103,3152 013,7,6,2,5,,2,True,False,Poor
+103,3153 015,7,6,9,5,,5,False,False,Fair
+103,3154 018,1,6,2,4,,1,True,False,Poor
+103,3154A023,9,6,5,5,,5,False,False,Fair
+103,3154B019A,0,6,2,5,,0,True,False,Poor
+103,3154C019A,0,6,2,5,,0,True,False,Poor
+103,3155N014,6,7,5,5,,5,False,False,Fair
+103,3155S014,6,7,5,5,,5,False,False,Fair
+103,3156 050,9,7,9,5,,5,False,False,Fair
+103,3161 028A,8,3,2,0,,0,True,False,Poor
+103,3162 466,5,5,5,5,,5,False,False,Fair
+103,3163 493,5,6,3,5,,3,True,False,Poor
+103,3164 036,0,5,2,5,,0,True,False,Poor
+103,3202 013,2,6,4,5,,2,True,False,Poor
+103,3215 536,3,6,7,5,,3,True,False,Poor
+103,3216 536,0,6,6,5,,0,True,False,Poor
+103,3217 542A,7,4,N,5,,4,True,False,Poor
+103,3224 546,7,7,N,5,,5,False,False,Fair
+103,3231 018,9,6,7,5,,5,False,False,Fair
+103,3232 018,6,5,6,5,,5,False,False,Fair
+103,3235 525,5,6,4,5,,4,True,False,Poor
+103,3236 046,7,8,N,5,,5,False,False,Fair
+103,3237 046,7,5,2,5,,2,True,False,Poor
+103,3238 046,2,6,6,5,,2,True,False,Poor
+103,3239 046,9,6,4,5,,4,True,False,Poor
+103,3240 046,8,7,5,5,,5,False,False,Fair
+103,3241 534,7,6,5,5,,5,False,False,Fair
+103,3242 535,5,5,5,5,,5,False,False,Fair
+103,3247 483,5,7,6,5,,5,False,False,Fair
+103,3249 484,5,6,5,5,,5,False,False,Fair
+103,3251 524,8,6,5,5,,5,False,False,Fair
+103,3253N003,1,6,4,5,,1,True,False,Poor
+103,3253S003,1,6,4,5,,1,True,False,Poor
+103,3254N003,2,7,4,5,,2,True,False,Poor
+103,3254S003,2,7,4,5,,2,True,False,Poor
+103,3255 003,0,7,N,5,,0,True,False,Poor
+103,3256 535B,5,6,4,5,,4,True,False,Poor
+103,3257E021,1,6,3,5,,1,True,False,Poor
+103,3257W021,2,6,3,5,,2,True,False,Poor
+103,3258 536,4,6,5,5,,4,True,False,Poor
+103,3305 492,9,7,6,5,,5,False,False,Fair
+103,3306 493,5,7,6,5,,5,False,False,Fair
+103,3308 494,8,7,5,5,,5,False,False,Fair
+103,3314 024,4,5,2,5,,2,True,False,Poor
+103,3323 447,7,9,N,5,,5,False,False,Fair
+103,3329 000,7,7,3,5,,3,True,False,Poor
+103,3347 449,5,7,4,5,,4,True,False,Poor
+103,3348 463,2,7,5,5,,2,True,False,Poor
+103,3349 072,9,6,5,5,,5,False,False,Fair
+103,3350 072,1,8,6,5,,1,True,False,Poor
+103,3352 434,7,7,N,5,,5,False,False,Fair
+103,3357 451,7,7,7,5,,5,False,False,Fair
+103,3365N002,6,7,4,5,,4,True,False,Poor
+103,3365S002,6,7,4,5,,4,True,False,Poor
+103,3366 493,1,6,5,5,,1,True,False,Poor
+103,3368 466,9,6,N,5,,5,False,False,Fair
+103,3377 501,7,6,N,5,,5,False,False,Fair
+103,3410 113,7,6,N,5,,5,False,False,Fair
+103,3420 058,8,7,4,5,,4,True,False,Poor
+103,3421 058,8,7,4,5,,4,True,False,Poor
+103,3424 026,7,5,5,5,,5,False,False,Fair
+103,3425 026,7,6,9,5,,5,False,False,Fair
+103,3429 026,5,6,6,5,,5,False,False,Fair
+103,3437 058,1,4,4,5,,1,True,False,Poor
+103,3438 382A,9,7,4,5,,4,True,False,Poor
+103,3440 382,0,6,7,5,,0,True,False,Poor
+103,3442 092,8,7,9,5,,5,False,False,Fair
+103,3443 376,7,5,N,5,,5,False,False,Fair
+103,3445 054,9,7,5,5,,5,False,False,Fair
+103,3450 382,8,7,5,5,,5,False,False,Fair
+103,3453 361,0,7,6,5,,0,True,False,Poor
+103,3454 357,1,6,3,5,,1,True,False,Poor
+103,3456 363,7,6,5,5,,5,False,False,Fair
+103,3460 381,0,5,4,5,,0,True,False,Poor
+103,3462 390A,2,7,6,5,,2,True,False,Poor
+103,3463 396,4,7,N,5,,4,True,False,Poor
+103,3490 394A,2,7,5,5,,2,True,False,Poor
+103,3504 113,0,5,9,5,,0,True,False,Poor
+103,3508 113,7,6,9,5,,5,False,False,Fair
+103,3514 024,9,6,9,5,,5,False,False,Fair
+103,3523 334,9,7,5,5,,5,False,False,Fair
+103,3524 083,7,7,N,5,,5,False,False,Fair
+103,3525 331,5,7,4,5,,4,True,False,Poor
+103,3527 326,1,6,4,5,,1,True,False,Poor
+103,3530 410,6,5,4,5,,4,True,False,Poor
+103,3537 402,7,6,N,5,,5,False,False,Fair
+103,3553 060,7,6,N,5,,5,False,False,Fair
+103,3555 060,7,5,N,5,,5,False,False,Fair
+103,3558 417,6,8,7,5,,5,False,False,Fair
+103,3564 413,7,7,N,5,,5,False,False,Fair
+103,3569 419,7,5,N,5,,5,False,False,Fair
+103,3583 026,5,6,6,5,,5,False,False,Fair
+103,3592 412,7,6,N,5,,5,False,False,Fair
+103,3593 412,7,7,N,5,,5,False,False,Fair
+103,3617 113,4,6,N,5,,4,True,False,Poor
+103,3627 606,7,8,N,5,,5,False,False,Fair
+103,3630 593,7,7,N,5,,5,False,False,Fair
+103,3631 579,7,5,N,5,,5,False,False,Fair
+103,3634 040,7,6,5,5,,5,False,False,Fair
+103,3636 565,8,7,5,5,,5,False,False,Fair
+103,3642 018,7,5,5,2,,2,True,False,Poor
+103,3644 018,0,6,5,4,,0,True,False,Poor
+103,3653 484,0,7,N,5,,0,True,False,Poor
+103,3659 028,5,5,4,5,,4,True,False,Poor
+103,3670 432,7,7,N,5,,5,False,False,Fair
+103,3673 048,7,5,2,3,,2,True,False,Poor
+103,3706 000,5,6,7,5,,5,False,False,Fair
+103,3707 050,0,6,2,5,,0,True,False,Poor
+103,3708 024,4,6,6,5,,4,True,False,Poor
+103,3709 024,7,7,4,5,,4,True,False,Poor
+103,3713 277,8,7,9,5,,5,False,False,Fair
+103,3714 266,3,5,5,5,,3,True,False,Poor
+103,3715 267,8,6,5,5,,5,False,False,Fair
+103,3717 257,9,6,5,5,,5,False,False,Fair
+103,3725N014,8,6,7,5,,5,False,False,Fair
+103,3725S014,8,6,7,5,,5,False,False,Fair
+103,3808 197,1,6,3,5,,1,True,False,Poor
+103,3809 022,2,7,5,5,,2,True,False,Poor
+103,3811 016,1,7,9,5,,1,True,False,Poor
+103,3812 016,3,6,6,5,,3,True,False,Poor
+103,3815N014,8,7,8,5,,5,False,False,Fair
+103,3815S014,7,6,7,5,,5,False,False,Fair
+103,3818 038,6,4,4,5,,4,True,False,Poor
+103,3822 039,0,7,5,5,,0,True,False,Poor
+103,3908 633,4,6,5,5,,4,True,False,Poor
+103,3911 036,2,6,5,5,,2,True,False,Poor
+103,3920 212,6,7,9,5,,5,False,False,Fair
+103,3924 224,0,6,7,5,,0,True,False,Poor
+103,3930 225,6,7,N,5,,5,False,False,Fair
+103,3933N014,3,7,7,5,,3,True,False,Poor
+103,3933S014,0,5,7,5,,0,True,False,Poor
+103,3940 038,6,6,5,5,,5,False,False,Fair
+103,000000001494016,1,5,5,5,,1,True,False,Poor
+103,000000001495034,3,4,9,5,,3,True,False,Poor
+103,000000001496002,1,5,4,5,,1,True,False,Poor
+103,1902 082,9,5,9,5,,5,False,False,Fair

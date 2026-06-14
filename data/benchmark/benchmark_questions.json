@@ -1,0 +1,162 @@
+[
+  {
+    "id": "q01",
+    "question": "What is the definition of a Structurally Deficient bridge?",
+    "gold_item_numbers": ["58", "59", "60", "62"],
+    "gold_answer": "A bridge is classified as Structurally Deficient when any of the condition ratings for Deck (Item 58), Superstructure (Item 59), Substructure (Item 60), or Culvert (Item 62) is rated 4 or below.",
+    "question_type": "simple_lookup",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q02",
+    "question": "What does a Deck condition rating of 3 mean?",
+    "gold_item_numbers": ["58"],
+    "gold_answer": "A condition rating of 3 for Item 58 (Deck) indicates 'Serious condition' with loss of section, deterioration, spalling, or scour that has seriously affected primary structural components.",
+    "question_type": "simple_lookup",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q03",
+    "question": "What does a Superstructure condition rating of 7 indicate?",
+    "gold_item_numbers": ["59"],
+    "gold_answer": "A condition rating of 7 for Item 59 (Superstructure) indicates 'Good condition' with some minor problems noted.",
+    "question_type": "simple_lookup",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q04",
+    "question": "What is Item 60 and what does it measure?",
+    "gold_item_numbers": ["60"],
+    "gold_answer": "Item 60 is the Substructure condition rating. It measures the physical condition of piers, abutments, piles, fenders, footings, and other substructure components on a 0-9 scale.",
+    "question_type": "simple_lookup",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q05",
+    "question": "When is a culvert considered to be in Poor condition?",
+    "gold_item_numbers": ["62"],
+    "gold_answer": "A culvert (Item 62) is considered in Poor condition when its condition rating is 4 or below. A rating of 4 means there are major deterioration or structural distress issues.",
+    "question_type": "simple_lookup",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q06",
+    "question": "If a bridge has a Substructure rating of 4, is it Structurally Deficient?",
+    "gold_item_numbers": ["60", "58", "59", "62"],
+    "gold_answer": "Yes. A Substructure rating (Item 60) of 4 meets the threshold for Structurally Deficient classification, as any condition rating of 4 or below triggers the SD designation.",
+    "question_type": "cross_reference",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q07",
+    "question": "What is Item 113 and when is a bridge considered Scour Critical?",
+    "gold_item_numbers": ["113"],
+    "gold_answer": "Item 113 is the Scour Critical Bridges rating. A bridge is considered scour critical when Item 113 is coded 3 or below, indicating the bridge foundations are determined to be unstable due to observed scour or potential scour conditions.",
+    "question_type": "simple_lookup",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q08",
+    "question": "What does Item 41 indicate and what code means a bridge is closed?",
+    "gold_item_numbers": ["41"],
+    "gold_answer": "Item 41 indicates the operational status of the structure (Open, Posted, or Closed). A code of 'K' means the bridge is closed to all traffic.",
+    "question_type": "simple_lookup",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q09",
+    "question": "What is Item 70 and when is load posting required?",
+    "gold_item_numbers": ["70"],
+    "gold_answer": "Item 70 (Bridge Posting) indicates whether a bridge is posted for load capacity restrictions. Posting is required when the bridge cannot safely carry legal loads.",
+    "question_type": "simple_lookup",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q10",
+    "question": "A bridge has Deck=6, Superstructure=4, Substructure=7. What is its compliance status?",
+    "gold_item_numbers": ["58", "59", "60"],
+    "gold_answer": "This bridge is Structurally Deficient. The Superstructure condition rating (Item 59) is 4, which meets the threshold of ≤ 4 for Structurally Deficient classification. The minimum condition rating is 4 (from Superstructure), placing it in the 'Poor' category.",
+    "question_type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q11",
+    "question": "A bridge has Deck=7, Superstructure=8, Substructure=6. Is it structurally deficient?",
+    "gold_item_numbers": ["58", "59", "60"],
+    "gold_answer": "No, this bridge is NOT Structurally Deficient. The minimum condition rating is 6 (Substructure), which is above the threshold of 4. The bridge falls in the 'Fair' condition category (minimum rating 5-6).",
+    "question_type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q12",
+    "question": "What is the difference between condition ratings and appraisal ratings in the NBI?",
+    "gold_item_numbers": ["58", "59", "60", "67", "68", "71"],
+    "gold_answer": "Condition ratings (Items 58-62) evaluate the physical condition of bridge components on a 0-9 scale. Appraisal ratings (Items 67-72) evaluate the bridge's functional adequacy compared to current standards, including structural evaluation, deck geometry, and waterway adequacy.",
+    "question_type": "cross_reference",
+    "difficulty": "hard"
+  },
+  {
+    "id": "q13",
+    "question": "What does a condition rating of 9 mean for any bridge component?",
+    "gold_item_numbers": ["58", "59", "60"],
+    "gold_answer": "A condition rating of 9 means 'Excellent condition' — the component is in essentially new or as-built condition with no noteworthy deficiencies.",
+    "question_type": "simple_lookup",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q14",
+    "question": "What does a condition rating of 0 indicate?",
+    "gold_item_numbers": ["58", "59", "60"],
+    "gold_answer": "A condition rating of 0 indicates a 'Failed condition' — the bridge is out of service and beyond corrective action. The component has failed to the point that it is no longer functional.",
+    "question_type": "simple_lookup",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q15",
+    "question": "What are the three condition categories (Good, Fair, Poor) and their rating ranges?",
+    "gold_item_numbers": ["58", "59", "60", "62"],
+    "gold_answer": "Bridge condition is determined by the lowest condition rating: Good (≥7), Fair (5-6), Poor (≤4). Poor corresponds to Structurally Deficient.",
+    "question_type": "cross_reference",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q16",
+    "question": "What does 'N' mean as a condition rating value?",
+    "gold_item_numbers": ["58", "59", "60", "62"],
+    "gold_answer": "'N' means Not Applicable. It is used when the component does not exist for this type of structure. For example, a culvert would have 'N' for Deck, Superstructure, and Substructure ratings, using only the Culvert rating (Item 62).",
+    "question_type": "simple_lookup",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q17",
+    "question": "What is Item 36 and what does it cover?",
+    "gold_item_numbers": ["36"],
+    "gold_answer": "Item 36 covers Traffic Safety Features including four sub-items: 36A (Bridge Railings), 36B (Transitions), 36C (Approach Guardrail), and 36D (Approach Guardrail Ends). Each is coded to indicate whether it meets current acceptable standards.",
+    "question_type": "simple_lookup",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q18",
+    "question": "What is fracture critical and which NBI item tracks it?",
+    "gold_item_numbers": ["92"],
+    "gold_answer": "A fracture critical bridge contains steel members in tension whose failure would cause a portion of or the entire bridge to collapse. Item 92A tracks whether fracture critical members are present.",
+    "question_type": "simple_lookup",
+    "difficulty": "hard"
+  },
+  {
+    "id": "q19",
+    "question": "A bridge has Deck=5, Superstructure=5, Substructure=5, Culvert=N. What category is it?",
+    "gold_item_numbers": ["58", "59", "60", "62"],
+    "gold_answer": "This bridge is in the 'Fair' condition category. The minimum applicable condition rating is 5, which falls in the Fair range (5-6). It is NOT Structurally Deficient (that requires ≤4).",
+    "question_type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q20",
+    "question": "What is the Sufficiency Rating and how is it calculated?",
+    "gold_item_numbers": ["67", "68", "69", "70", "71"],
+    "gold_answer": "The Sufficiency Rating is a numeric value from 0 to 100 that indicates the overall sufficiency of a bridge. It considers structural adequacy and safety, serviceability and functional obsolescence, essentiality for public use, and special reductions.",
+    "question_type": "cross_reference",
+    "difficulty": "hard"
+  }
+]

@@ -1,0 +1,44 @@
+# Byte-compiled
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+
+# Data files (large, not tracked in git)
+data/coding_guide/*.pdf
+data/nbi/*.txt
+data/nbi/*.csv
+data/nbi/*.parquet
+
+# Docker volumes
+pgdata/
+
+# Results (generated)
+results/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model files
+*.gguf
+*.bin
+
+# Paper files
+paper/

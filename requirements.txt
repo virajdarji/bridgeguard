@@ -1,0 +1,58 @@
+# ===================================================
+# Edge-Based Agentic RAG for FHWA Bridge Compliance
+# Python Dependencies
+# ===================================================
+
+# --- Core LLM / RAG Framework ---
+langchain>=0.2.0
+langchain-community>=0.2.0
+langgraph>=0.1.0
+langchain-postgres>=0.0.6
+
+# --- Local LLM Interface ---
+ollama>=0.2.0
+
+# --- Embeddings & Vector Store ---
+pgvector>=0.3.0
+psycopg2-binary>=2.9.9
+sqlalchemy>=2.0.0
+
+# --- Document Processing ---
+pypdf>=4.0.0
+pdfplumber>=0.11.0
+unstructured>=0.14.0
+python-magic>=0.4.27
+
+# --- Data Processing ---
+pandas>=2.2.0
+numpy>=1.26.0
+pyarrow>=16.0.0
+
+# --- Chunking & Text Processing ---
+tiktoken>=0.7.0
+nltk>=3.8.0
+
+# --- Evaluation & Metrics ---
+scikit-learn>=1.4.0
+ragas>=0.1.0
+rouge-score>=0.1.2
+scipy>=1.13.0
+
+# --- Visualization & Analysis ---
+matplotlib>=3.8.0
+seaborn>=0.13.0
+plotly>=5.22.0
+
+# --- Configuration & Logging ---
+python-dotenv>=1.0.0
+pyyaml>=6.0.0
+loguru>=0.7.0
+rich>=13.7.0
+
+# --- Testing ---
+pytest>=8.0.0
+pytest-asyncio>=0.23.0
+
+# --- Jupyter (for notebooks) ---
+jupyterlab>=4.2.0
+ipywidgets>=8.1.0

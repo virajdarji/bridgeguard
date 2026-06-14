@@ -1,0 +1,114 @@
+# ===================================================
+# Edge-Based Agentic RAG — Air-Gapped Docker Stack
+# ===================================================
+# This compose file brings up the complete air-gapped
+# compliance system. No internet access required after
+# initial image pull and model download.
+# ===================================================
+
+version: "3.9"
+
+services:
+  # --------------------------------------------------
+  # PostgreSQL with pgvector extension
+  # Stores both vector embeddings (Coding Guide chunks)
+  # and relational data (NBI bridge records)
+  # --------------------------------------------------
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: fhwa-pgvector
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: fhwa_compliance
+      POSTGRES_USER: fhwa_agent
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-bridge_compliance_2024}
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U fhwa_agent -d fhwa_compliance"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    deploy:
+      resources:
+        limits:
+          memory: 2G
+
+  # --------------------------------------------------
+  # Ollama — Local LLM and Embedding Model Server
+  # Runs Llama 3 8B (generation) and nomic-embed-text
+  # (embeddings) entirely on local hardware.
+  # --------------------------------------------------
+  ollama:
+    image: ollama/ollama:latest
+    container_name: fhwa-ollama
+    restart: unless-stopped
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_models:/root/.ollama
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:11434/api/tags"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    deploy:
+      resources:
+        limits:
+          memory: 12G
+    # Uncomment below for GPU acceleration (NVIDIA)
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           count: 1
+    #           capabilities: [gpu]
+
+  # --------------------------------------------------
+  # Compliance Agent Application
+  # The agentic RAG engine that orchestrates retrieval,
+  # reasoning, and compliance flagging.
+  # --------------------------------------------------
+  agent:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.agent
+    container_name: fhwa-agent
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+      ollama:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql://fhwa_agent:${POSTGRES_PASSWORD:-bridge_compliance_2024}@postgres:5432/fhwa_compliance
+      OLLAMA_BASE_URL: http://ollama:11434
+      LLM_MODEL: llama3:8b
+      EMBEDDING_MODEL: nomic-embed-text
+      LOG_LEVEL: INFO
+    volumes:
+      - ../data:/app/data:ro
+      - ../results:/app/results
+    # No ports exposed — agent runs as a batch process
+    # or can be extended with a REST API later
+    network_mode: "bridge"
+
+volumes:
+  pgdata:
+    driver: local
+  ollama_models:
+    driver: local
+
+# --------------------------------------------------
+# Network Configuration
+# All services communicate on an internal bridge
+# network. No external internet access required.
+# --------------------------------------------------
+networks:
+  default:
+    driver: bridge
+    internal: false  # Set to true for strict air-gap enforcement
