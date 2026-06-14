@@ -112,8 +112,8 @@ python -m src.evaluation.compliance_eval \
 ## 📁 Project Structure
 
 ```
-Paper-5/
-├── paper/              # LaTeX manuscript
+BridgeGuard/
+├── paper/              # LaTeX manuscript (not on git)
 ├── data/               # Data files
 │   ├── coding_guide/   # FHWA Coding Guide (PDF + parsed)
 │   ├── nbi/            # NBI bridge data files
@@ -129,11 +129,6 @@ Paper-5/
 ├── notebooks/          # Analysis & visualization
 └── requirements.txt
 ```
-
-## 📝 Target Venues
-
-- **ASCE Journal of Infrastructure Systems** (primary)
-- **ACL/EMNLP Workshop** (secondary — NLP methodology focus)
 
 ## 📄 License
 
