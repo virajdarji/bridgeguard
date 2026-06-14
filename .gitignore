@@ -42,3 +42,8 @@ Thumbs.db
 
 # Paper files
 paper/
+
+# Internal project tracking
+TASK.md
+IMPLEMENTATION_PLAN.md
+WALKTHROUGH.md
