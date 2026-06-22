@@ -1,0 +1,51 @@
+state_code,structure_number,deck_cond,superstructure_cond,substructure_cond,culvert_cond,scour_critical,open_posted_closed,bridge_posting,group,min_condition_rating,is_structurally_deficient,is_scour_critical,condition_category
+48,250630AA0404001,3,1,5,N,5,K,0,borderline_culvert_N,1,True,False,Poor
+48,040910231701001,3,3,4,N,5,B,5,borderline_culvert_N,3,True,False,Poor
+48,130080AA0103001,3,3,4,N,5,P,0,borderline_culvert_N,3,True,False,Poor
+48,250440216501002,3,3,5,N,8,P,4,borderline_culvert_N,3,True,False,Poor
+48,010750AA0154001,3,4,2,N,5,K,0,borderline_culvert_N,2,True,False,Poor
+48,081280AA0153001,3,4,4,N,8,K,0,borderline_culvert_N,3,True,False,Poor
+48,201760AA0263001,3,4,4,N,5,K,0,borderline_culvert_N,3,True,False,Poor
+48,241160AA8883001,3,5,2,N,8,P,0,borderline_culvert_N,2,True,False,Poor
+48,250970031102006,3,5,3,N,8,P,3,borderline_culvert_N,3,True,False,Poor
+48,171660AA0216002,3,6,5,N,5,P,0,borderline_culvert_N,3,True,False,Poor
+48,180570237402341,3,6,5,N,N,P,4,borderline_culvert_N,3,True,False,Poor
+48,011940AA2127001,4,3,5,N,5,P,0,borderline_culvert_N,3,True,False,Poor
+48,250790AA0225001,4,4,2,N,5,K,0,borderline_culvert_N,2,True,False,Poor
+48,201460109602014,4,4,3,N,3,P,0,borderline_culvert_N,3,True,True,Poor
+48,041880009005064,4,4,4,N,N,A,5,borderline_culvert_N,4,True,False,Poor
+48,000021594-62598,7,7,7,N,8,P,5,posting_discrepancy,7,False,False,Good
+48,000021594-TMP07,5,6,6,N,8,P,5,posting_discrepancy,5,False,False,Fair
+48,000021594-TMP08,7,6,5,N,8,P,5,posting_discrepancy,5,False,False,Fair
+48,000021594-TMP09,6,6,6,N,8,P,5,posting_discrepancy,6,False,False,Fair
+48,010600AA0105001,7,6,7,N,5,P,5,posting_discrepancy,6,False,False,Fair
+48,010600AA0215001,6,5,5,N,5,P,5,posting_discrepancy,5,False,False,Fair
+48,010750AA0124002,6,6,5,N,5,P,5,posting_discrepancy,5,False,False,Fair
+48,010750AA0242001,7,6,6,N,5,P,5,posting_discrepancy,6,False,False,Fair
+48,010750AA0295001,7,6,5,N,5,P,5,posting_discrepancy,5,False,False,Fair
+48,010750AA0389002,7,6,6,N,5,P,5,posting_discrepancy,6,False,False,Fair
+48,010750AA0396001,7,6,6,N,5,P,5,posting_discrepancy,6,False,False,Fair
+48,010750AA0624002,6,6,4,N,5,P,5,posting_discrepancy,4,True,False,Poor
+48,010750AA0624003,7,6,4,N,5,P,5,posting_discrepancy,4,True,False,Poor
+48,010750AA0681001,8,6,6,N,5,P,5,posting_discrepancy,6,False,False,Fair
+48,010750F00025001,8,6,5,N,5,P,5,posting_discrepancy,5,False,False,Fair
+48,010750004505027,7,6,6,N,4,A,5,borderline_scour,6,False,False,Fair
+48,010750004505028,7,5,5,N,3,A,5,borderline_scour,5,False,True,Fair
+48,010750004506034,7,7,6,N,3,A,5,borderline_scour,6,False,True,Fair
+48,010750027903020,6,6,6,N,4,A,5,borderline_scour,6,False,False,Fair
+48,010750062001002,6,5,5,N,3,A,5,borderline_scour,5,False,True,Fair
+48,010750170902008,7,6,3,N,3,P,3,borderline_scour,3,True,True,Poor
+48,010750213902002,7,6,7,N,4,A,5,borderline_scour,6,False,False,Fair
+48,010750213903014,7,7,5,N,3,A,5,borderline_scour,5,False,True,Fair
+48,010750313901001,7,7,3,N,3,A,5,borderline_scour,3,True,True,Poor
+48,010920004503153,6,6,6,N,4,A,5,borderline_scour,6,False,False,Fair
+103,1148A330,7,7,4,5,,0,2,mixed_ratings,4,True,False,Poor
+103,1254 350,9,7,4,5,,0,2,mixed_ratings,4,True,False,Poor
+103,1267N067,8,7,4,5,,0,2,mixed_ratings,4,True,False,Poor
+103,1475 437,7,8,4,5,,0,2,mixed_ratings,4,True,False,Poor
+103,1729 056,8,7,4,5,,0,2,mixed_ratings,4,True,False,Poor
+103,2156A156,9,7,4,5,,0,2,mixed_ratings,4,True,False,Poor
+103,2364B364,8,7,4,5,,0,2,mixed_ratings,4,True,False,Poor
+103,3420 058,8,7,4,5,,0,2,mixed_ratings,4,True,False,Poor
+103,3421 058,8,7,4,5,,0,2,mixed_ratings,4,True,False,Poor
+103,3438 382A,9,7,4,5,,0,2,mixed_ratings,4,True,False,Poor

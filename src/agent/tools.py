@@ -206,11 +206,16 @@ def query_bridge_data(sql_query: str) -> str:
         # Single record — format as key-value pairs
         record = results[0]
         lines = []
+        has_noncompliant = False
         for k, v in record.items():
             if v is not None:
                 hint = get_compliance_hint(k, v)
+                if "NON-COMPLIANT" in hint:
+                    has_noncompliant = True
                 lines.append(f"  {k}: {v}{hint}")
-        return "Bridge Record:\n" + "\n".join(lines)
+        
+        status_line = "  OVERALL_COMPLIANCE_STATUS: " + ("NON-COMPLIANT" if has_noncompliant else "COMPLIANT")
+        return f"Bridge Record:\n{status_line}\n" + "\n".join(lines)
     else:
         # Multiple records — format as table
         headers = list(results[0].keys())
